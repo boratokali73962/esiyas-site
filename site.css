@@ -1,0 +1,69 @@
+/* Shared styles for the E-Siyaş hub (index.html) and the apps page (apps.html).
+   One frame (midnight + Cinzel/Inter, as in the logo), two accents:
+   gold = Decor (3D-printed products), teal = Apps (software). */
+:root{color-scheme:dark;--bg:#121826;--deep:#0b0f19;--card:#1a2232;--ink:#f3eee4;--soft:#b9b2a3;--gold:#d4ae64;--gold2:#f1dca8;--gold3:#8a6a2f;--teal:#5fd0c2;--teal2:#b6efe6;--teal3:#2c7a72;--line:#2c3547}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Cinzel,Georgia,serif;font-weight:700;line-height:1.1;letter-spacing:-.01em;margin:0;color:var(--gold2)}
+a{color:inherit}
+.band{padding-block:clamp(44px,6vw,96px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1240px;margin:0 auto}
+header{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--deep) 90%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);padding-block:10px;padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+header .wrap{display:flex;align-items:center;gap:20px;flex-wrap:wrap}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;font:700 21px/1 Cinzel,serif;color:var(--gold2)}
+.logo img{width:38px;height:38px;border-radius:8px;object-fit:cover}
+nav{display:flex;gap:22px;margin-left:auto;flex-wrap:wrap}
+nav a{text-decoration:none;font-weight:500;color:var(--soft)}
+nav a:hover,nav a[aria-current]{color:var(--gold2)}
+.kicker{font:600 13px/1.2 Inter,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);margin:0 0 14px}
+.kicker a{text-decoration:none}
+.t .kicker,.kicker.t{color:var(--teal)}
+.btns{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 22px;border-radius:10px;font:600 16px Inter,sans-serif;text-decoration:none;border:1px solid transparent;cursor:pointer}
+.btn.main{background:linear-gradient(#e6c47e,#c39a4c);color:#1a1408}
+.btn.main:hover{background:linear-gradient(#f0d290,#cfa658)}
+.btn.ghost{border-color:var(--gold3);color:var(--gold2);background:none}
+.btn.ghost:hover{background:#d4ae6418}
+.btn.tmain{background:linear-gradient(#7fe0d4,#3fb3a5);color:#06201d}
+.btn.tmain:hover{background:linear-gradient(#97eadf,#4cc2b3)}
+.btn.tghost{border-color:var(--teal3);color:var(--teal2);background:none}
+.btn.tghost:hover{background:#5fd0c218}
+.head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:16px 24px;margin-bottom:28px}
+.head h2{font-size:clamp(30px,3.6vw,44px)}
+.head p{color:var(--soft);margin:8px 0 0;max-width:36em}
+.t h1,.t h2,.t h3{color:var(--teal2)}
+
+/* phone mock-up of the İsim Şehir game (drawn in CSS, no screenshot needed) */
+.phone{width:min(260px,70vw);aspect-ratio:9/18.5;border-radius:36px;padding:12px;background:#05080e;box-shadow:0 0 0 2px #2b3446,0 30px 60px -25px #000;margin-inline:auto}
+.screen{height:100%;border-radius:26px;background:linear-gradient(170deg,#173a40,#0f1d2b 60%);display:flex;flex-direction:column;align-items:center;padding:18px 14px;gap:10px;overflow:hidden}
+.screen .app{font:700 15px Cinzel,serif;color:var(--teal2)}
+.screen .letter{width:86px;height:86px;border-radius:22px;display:grid;place-items:center;background:var(--teal);color:#06201d;font:700 54px/1 Cinzel,serif;margin:6px 0 4px}
+.screen .cats{width:100%;display:grid;gap:7px}
+.screen .cats span{display:flex;justify-content:space-between;font-size:12.5px;background:#ffffff10;border-radius:8px;padding:7px 10px;color:#dfeeee}
+.screen .cats b{font-weight:600;color:var(--teal2)}
+.screen .who{margin-top:auto;font-size:11px;color:#9fb9b9;text-align:center}
+
+footer{background:var(--deep);border-top:1px solid var(--line);color:var(--soft)}
+footer .wrap{display:flex;flex-wrap:wrap;gap:16px 32px;align-items:center;justify-content:space-between}
+
+/* contact (shared) */
+.contact .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:clamp(24px,5vw,72px)}
+.contact h2{font-size:clamp(30px,3.6vw,44px);margin-bottom:14px}
+.contact .lead{color:var(--soft)}
+dl{margin:24px 0 0;display:grid;gap:14px}
+dt{font-size:14px;color:var(--soft)}
+dd{margin:0;font-weight:600;font-size:18px}
+form{display:grid;gap:14px}
+.row2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+label{display:grid;gap:6px;font-size:14px;font-weight:500}
+input,textarea,select{font:16px Inter,sans-serif;padding:12px 14px;border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--ink)}
+input:focus,textarea:focus,select:focus{outline:2px solid var(--gold);border-color:transparent}
+textarea{min-height:140px;resize:vertical}
+.chk{display:flex;gap:10px;align-items:flex-start;font-weight:400;color:var(--soft)}
+.chk input{margin-top:4px;width:18px;height:18px;accent-color:var(--gold)}
+form .btn{justify-self:start}
+.ok{background:#d4ae641f;border:1px solid var(--gold3);border-radius:10px;padding:14px}
+
+@media(max-width:860px){.contact .wrap{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){header nav{order:3;width:100%;margin-left:0;gap:16px;font-size:15px}.row2{grid-template-columns:minmax(0,1fr)}}

@@ -1,7 +1,7 @@
 /* Shared styles for the E-Siyaş hub (index.html) and the apps page (apps.html).
    One frame (midnight + Cinzel/Inter, as in the logo), two accents:
    gold = Decor (3D-printed products), teal = Apps (software). */
-:root{color-scheme:dark;--bg:#121826;--deep:#0b0f19;--card:#1a2232;--ink:#f3eee4;--soft:#b9b2a3;--gold:#d4ae64;--gold2:#f1dca8;--gold3:#8a6a2f;--teal:#5fd0c2;--teal2:#b6efe6;--teal3:#2c7a72;--line:#2c3547}
+:root{color-scheme:light;--bg:#f4f6f9;--deep:#e9eef4;--card:#ffffff;--ink:#1f2a3d;--soft:#5b6577;--gold:#96722f;--gold2:#1d2c4a;--gold3:#d9c491;--teal:#2e9c90;--teal2:#1d5a63;--teal3:#a9d8d1;--line:#d8dfe8}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
@@ -9,7 +9,7 @@ h1,h2,h3{font-family:Cinzel,Georgia,serif;font-weight:700;line-height:1.1;letter
 a{color:inherit}
 .band{padding-block:clamp(44px,6vw,96px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
 .wrap{max-width:1240px;margin:0 auto}
-header{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--deep) 90%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);padding-block:10px;padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+header{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--card) 88%,transparent);backdrop-filter:blur(8px);box-shadow:0 1px 0 #ffffff80;border-bottom:1px solid var(--line);padding-block:10px;padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
 header .wrap{display:flex;align-items:center;gap:20px;flex-wrap:wrap}
 .logo{display:flex;align-items:center;gap:10px;text-decoration:none;font:700 21px/1 Cinzel,serif;color:var(--gold2)}
 .logo img{width:38px;height:38px;border-radius:8px;object-fit:cover}
@@ -25,7 +25,7 @@ nav a:hover,nav a[aria-current]{color:var(--gold2)}
 .btn.main:hover{background:linear-gradient(#f0d290,#cfa658)}
 .btn.ghost{border-color:var(--gold3);color:var(--gold2);background:none}
 .btn.ghost:hover{background:#d4ae6418}
-.btn.tmain{background:linear-gradient(#7fe0d4,#3fb3a5);color:#06201d}
+.btn.tmain{background:linear-gradient(#8fd9cf,#5bbdb1);color:#06201d}
 .btn.tmain:hover{background:linear-gradient(#97eadf,#4cc2b3)}
 .btn.tghost{border-color:var(--teal3);color:var(--teal2);background:none}
 .btn.tghost:hover{background:#5fd0c218}
@@ -35,13 +35,13 @@ nav a:hover,nav a[aria-current]{color:var(--gold2)}
 .t h1,.t h2,.t h3{color:var(--teal2)}
 
 /* phone mock-up of the İsim Şehir game (drawn in CSS, no screenshot needed) */
-.phone{width:min(260px,70vw);aspect-ratio:9/18.5;border-radius:36px;padding:12px;background:#05080e;box-shadow:0 0 0 2px #2b3446,0 30px 60px -25px #000;margin-inline:auto}
+.phone{width:min(260px,70vw);aspect-ratio:9/18.5;border-radius:36px;padding:12px;background:#05080e;box-shadow:0 0 0 2px #c9d2de,0 30px 60px -25px #1f2a3d55;margin-inline:auto}
 .screen{height:100%;border-radius:26px;background:linear-gradient(170deg,#173a40,#0f1d2b 60%);display:flex;flex-direction:column;align-items:center;padding:18px 14px;gap:10px;overflow:hidden}
-.screen .app{font:700 15px Cinzel,serif;color:var(--teal2)}
+.screen .app{font:700 15px Cinzel,serif;color:#b6efe6}
 .screen .letter{width:86px;height:86px;border-radius:22px;display:grid;place-items:center;background:var(--teal);color:#06201d;font:700 54px/1 Cinzel,serif;margin:6px 0 4px}
 .screen .cats{width:100%;display:grid;gap:7px}
 .screen .cats span{display:flex;justify-content:space-between;font-size:12.5px;background:#ffffff10;border-radius:8px;padding:7px 10px;color:#dfeeee}
-.screen .cats b{font-weight:600;color:var(--teal2)}
+.screen .cats b{font-weight:600;color:#b6efe6}
 .screen .who{margin-top:auto;font-size:11px;color:#9fb9b9;text-align:center}
 
 footer{background:var(--deep);border-top:1px solid var(--line);color:var(--soft)}

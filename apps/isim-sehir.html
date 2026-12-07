@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>İsim Şehir – E-Siyaş Apps</title>
-<meta name="description" content="İsim Şehir: the offline word game for friends nearby. Features, permissions, privacy policy (Türkçe / English) and support.">
+<meta name="description" content="İsim Şehir, the offline word game for friends nearby, for iOS and Android. Features, permissions, privacy policy (Türkçe / English) and support.">
 <link rel="icon" href="../icon.png">
 <link rel="stylesheet" href="../fonts.css">
 <link rel="stylesheet" href="../site.css">
@@ -13,6 +13,7 @@ nav a:hover,nav a[aria-current]{color:var(--teal2)}
 .hero{background:radial-gradient(100% 90% at 85% 30%,#173a40 0%,var(--deep) 65%)}
 .hero .wrap{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:center}
 .hero h1{font-size:clamp(36px,5.2vw,62px)}
+.logo-big{width:100%;max-width:420px;height:auto;border-radius:24px;justify-self:center;box-shadow:0 30px 60px -30px #000}
 .hero p.lead{font-size:clamp(17px,1.5vw,19px);color:var(--soft);max-width:34em;margin:20px 0 28px}
 .meta{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
 .meta span{font-size:14px;border:1px solid var(--teal3);border-radius:999px;padding:4px 12px;color:var(--teal2)}
@@ -65,19 +66,15 @@ input:focus,textarea:focus,select:focus{outline-color:var(--teal)}
       <div>
         <p class="kicker"><a href="../index.html">E-Siyaş</a> / <a href="../apps.html">Apps</a> / İsim Şehir</p>
         <h1>İsim Şehir</h1>
+        <p class="kicker" style="margin:12px 0 0">Kelime oyunu · word game for iOS and Android</p>
         <p class="lead">The classic “name, city, animal” word game for friends in the same room. Pick a letter, race to fill the categories. Phones connect directly over Bluetooth and Wi-Fi Direct, so a round works anywhere, even without internet.</p>
         <div class="btns">
-          <span class="btn tghost" aria-disabled="true" style="opacity:.7;cursor:default">Google Play: link coming soon</span>
+          <span class="btn tghost" aria-disabled="true" style="opacity:.7;cursor:default">App Store &amp; Google Play: links coming soon</span>
           <a class="btn tmain" href="#privacy">Privacy policy</a>
         </div>
-        <div class="meta"><span>Android</span><span>Free with ads</span><span>Turkish</span><span>Ages 13+</span><span>Offline multiplayer</span></div>
+        <div class="meta"><span>iOS</span><span>Android</span><span>Free with ads</span><span>Turkish</span><span>Ages 13+</span><span>Offline multiplayer</span></div>
       </div>
-      <div class="phone" aria-hidden="true"><div class="screen">
-        <span class="app">İsim Şehir</span>
-        <span class="letter">B</span>
-        <div class="cats"><span>İsim <b>Bora</b></span><span>Şehir <b>Bursa</b></span><span>Hayvan <b>Balık</b></span><span>Bitki <b>Biber</b></span><span>Eşya <b>Bardak</b></span></div>
-        <span class="who">Room open · 4 players</span>
-      </div></div>
+      <img class="logo-big" src="img/isim-sehir.jpg" alt="İsim Şehir – Kelime Oyunu logo: a cheerful boy with a book jumping over a Turkish city" width="480" height="480">
     </div>
   </section>
 
@@ -101,7 +98,7 @@ input:focus,textarea:focus,select:focus{outline-color:var(--teal)}
 
   <section class="band alt" id="permissions">
     <div class="wrap">
-      <div class="head"><div><p class="kicker">Permissions</p><h2>What the app asks for, and why</h2><p>You can revoke every permission in the Android settings at any time. Without them, playing with others is not possible.</p></div></div>
+      <div class="head"><div><p class="kicker">Permissions</p><h2>What the app asks for, and why</h2><p>You can revoke every permission in your phone’s settings at any time. Without them, playing with others is not possible. The list below describes the Android version.</p></div></div>
       <table>
         <thead><tr><th>Permission</th><th>Why it is needed</th></tr></thead>
         <tbody>
@@ -235,7 +232,7 @@ input:focus,textarea:focus,select:focus{outline-color:var(--teal)}
           <label>Email<input id="f-mail" type="email" required autocomplete="email"></label>
         </div>
         <label>Topic<select id="f-topic"><option>İsim Şehir: support</option><option>İsim Şehir: bug report</option><option>İsim Şehir: privacy or data request</option><option>İsim Şehir: feedback</option></select></label>
-        <label>Message<textarea id="f-msg" required placeholder="Phone model, Android version, what happened"></textarea></label>
+        <label>Message<textarea id="f-msg" required placeholder="iPhone or Android, phone model, what happened"></textarea></label>
         <label class="chk"><input id="f-ok" type="checkbox" required style="accent-color:var(--teal)"><span>I agree that my details are used to answer my request, as described in the <a href="../datenschutz.html">privacy policy</a>.</span></label>
         <button class="btn tmain" type="submit">Send by email</button>
         <div class="ok" id="f-done" hidden>Your email app opens with the message ready to send. You can also write directly to info@esiyas.de.</div>

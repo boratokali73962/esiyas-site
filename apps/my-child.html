@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>My Child – E-Siyaş Apps</title>
+<meta name="description" content="My Child: a new app by E-Siyaş for iOS and Android. Coming soon.">
+<link rel="icon" href="../icon.png">
+<link rel="stylesheet" href="../fonts.css">
+<link rel="stylesheet" href="../site.css">
+<style>
+nav a:hover,nav a[aria-current]{color:var(--teal2)}
+.hero{background:radial-gradient(100% 90% at 85% 30%,#dff1ee 0%,var(--deep) 70%)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:center}
+.hero h1{font-size:clamp(36px,5.2vw,62px)}
+.logo-big{width:100%;max-width:420px;height:auto;border-radius:24px;justify-self:center;box-shadow:0 0 0 1px #5fd0c233,0 30px 60px -30px #1f2a3d55}
+.hero p.lead{font-size:clamp(17px,1.5vw,19px);color:var(--soft);max-width:34em;margin:20px 0 28px}
+.meta{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
+.meta span{font-size:14px;border:1px solid var(--teal3);border-radius:999px;padding:4px 12px;color:var(--teal2)}
+.sub{position:sticky;top:59px;z-index:4;background:var(--bg);border-bottom:1px solid var(--line);padding:0 max(5vw,16px);overflow-x:auto}
+.sub .wrap{display:flex;gap:24px;white-space:nowrap}
+.sub a{display:inline-block;padding:14px 0;text-decoration:none;color:var(--soft);font-weight:500;flex:none}
+.sub a:hover{color:var(--teal2)}
+html{scroll-padding-top:120px}
+.feat{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.f{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px}
+.f h3{font-size:20px;margin-bottom:8px}
+.f p{margin:0;color:var(--soft)}
+.alt{background:var(--deep)}
+table{width:100%;border-collapse:collapse;font-size:15px}
+th,td{text-align:left;padding:14px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+th{color:var(--teal2);font-weight:600}
+td:first-child{font-weight:600;white-space:nowrap}
+td{color:var(--soft)}
+.policy{max-width:820px}
+.lang{display:flex;gap:8px;margin-bottom:24px}
+.lang button{font:500 15px Inter,sans-serif;min-height:42px;padding:0 16px;border-radius:999px;border:1px solid var(--line);background:none;color:var(--soft);cursor:pointer}
+.lang button[aria-pressed=true]{background:var(--teal);border-color:var(--teal);color:#06201d}
+.doc{color:var(--ink);line-height:1.65}
+.doc h3{font-size:20px;margin:30px 0 8px}
+.doc p,.doc li{color:var(--ink)}
+.doc a{color:var(--teal2)}
+input:focus,textarea:focus,select:focus{outline-color:var(--teal)}
+@media(max-width:900px){.feat{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:860px){.hero .wrap{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){.feat{grid-template-columns:minmax(0,1fr)}.sub{top:96px}td:first-child{white-space:normal}}
+</style>
+</head>
+<body class="t">
+
+<header>
+  <div class="wrap">
+    <a class="logo" href="../index.html"><img src="../icon.png" alt="">E-Siyaş</a>
+    <nav>
+      <a href="../index.html">Home</a>
+      <a href="../decor.html">Decor shop</a>
+      <a href="../apps.html" aria-current="page">Apps</a>
+      <a href="#support">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <section class="band hero">
+    <div class="wrap">
+      <div>
+        <p class="kicker"><a href="../index.html">E-Siyaş</a> / <a href="../apps.html">Apps</a> / My Child</p>
+        <h1>My Child</h1>
+        <p class="lead">A new app from E-Siyaş for iPhone and Android. It is in development now, and the full description, screenshots and store links will appear here at launch.</p>
+        <div class="btns">
+          <span class="btn tghost" aria-disabled="true" style="opacity:.7;cursor:default">App Store &amp; Google Play: coming soon</span>
+          <a class="btn tmain" href="#support">Get notified</a>
+        </div>
+        <div class="meta"><span>iOS</span><span>Android</span><span>Coming soon</span></div>
+      </div>
+      <img class="logo-big" src="img/my-child.jpg" alt="My_Child logo: parent and child figures inside a blue and gold shield" width="600" height="600">
+    </div>
+  </section>
+
+  <nav class="sub" aria-label="On this page"><div class="wrap">
+    <a href="#about">About</a><a href="#permissions">Permissions</a><a href="#privacy">Privacy policy</a><a href="#support">Support</a>
+  </div></nav>
+
+  <section class="band" id="about">
+    <div class="wrap">
+      <div class="head"><div><p class="kicker">About</p><h2>Çok yakında · Coming soon</h2><p>My Child is being built for iOS and Android. This page will show what the app does, its features and screenshots as soon as it is released.</p></div></div>
+    </div>
+  </section>
+
+  <section class="band alt" id="permissions">
+    <div class="wrap">
+      <div class="head"><div><p class="kicker">Permissions</p><h2>What the app asks for, and why</h2><p>Every permission the app uses will be listed here, with the reason, before the app is released.</p></div></div>
+    </div>
+  </section>
+
+  <section class="band" id="privacy">
+    <div class="wrap policy">
+      <div class="head"><div><p class="kicker">Privacy policy</p><h2>My Child privacy policy</h2><p>The privacy policy (Türkçe, English, Deutsch where needed) will be published on this page before the app goes live in the App Store and on Google Play.</p></div></div>
+    </div>
+  </section>
+
+  <section class="band contact alt" id="support">
+    <div class="wrap">
+      <div>
+        <h2>Support</h2>
+        <p class="lead">Want to know when My Child is released, or have a question? Write to the developer directly.</p>
+        <dl>
+          <div><dt>Email</dt><dd><a href="mailto:info@esiyas.de?subject=My%20Child">info@esiyas.de</a></dd></div>
+          <div><dt>Developer</dt><dd>E-Siyaş · TOKALI · <a href="../impressum.html">Impressum</a></dd></div>
+        </dl>
+      </div>
+      <form id="f">
+        <div class="row2">
+          <label>Name<input id="f-name" required autocomplete="name"></label>
+          <label>Email<input id="f-mail" type="email" required autocomplete="email"></label>
+        </div>
+        <label>Topic<select id="f-topic"><option>My Child: notify me at launch</option><option>My Child: question</option></select></label>
+        <label>Message<textarea id="f-msg" required placeholder="iPhone or Android, and your question"></textarea></label>
+        <label class="chk"><input id="f-ok" type="checkbox" required style="accent-color:var(--teal)"><span>I agree that my details are used to answer my request, as described in the <a href="../datenschutz.html">privacy policy</a>.</span></label>
+        <button class="btn tmain" type="submit">Send by email</button>
+        <div class="ok" id="f-done" hidden>Your email app opens with the message ready to send. You can also write directly to info@esiyas.de.</div>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer class="band" style="padding-block:28px">
+  <div class="wrap">
+    <span>© 2026 E-Siyaş · a Tokali family company · esiyas.de</span>
+    <nav>
+      <a href="../index.html">Home</a>
+      <a href="../apps.html">All apps</a>
+      <a href="../impressum.html">Impressum</a>
+      <a href="../datenschutz.html">Privacy (Datenschutz)</a>
+    </nav>
+  </div>
+</footer>
+
+<script>
+{
+  document.getElementById('f').addEventListener('submit', e => {
+    e.preventDefault();
+    const v = id => document.getElementById(id).value;
+    document.getElementById('f-done').hidden = false;
+    location.href = 'mailto:info@esiyas.de?subject=' + encodeURIComponent(v('f-topic')) + '&body=' + encodeURIComponent(v('f-msg') + '\n\n' + v('f-name') + ' <' + v('f-mail') + '>');
+  });
+}
+</script>
+</body>
+</html>

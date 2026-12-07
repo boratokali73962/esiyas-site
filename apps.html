@@ -10,7 +10,7 @@
 <link rel="stylesheet" href="site.css">
 <style>
 nav a:hover,nav a[aria-current]{color:var(--teal2)}
-.hero{background:radial-gradient(100% 90% at 85% 30%,#173a40 0%,var(--deep) 65%)}
+.hero{background:radial-gradient(100% 90% at 85% 30%,#dff1ee 0%,var(--deep) 70%)}
 .hero .wrap{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:center}
 .hero h1{font-size:clamp(36px,5.2vw,62px)}
 .hero p.lead{font-size:clamp(17px,1.5vw,19px);color:var(--soft);max-width:34em;margin:20px 0 28px}
@@ -27,6 +27,8 @@ a.card:hover{border-color:var(--teal3);transform:translateY(-3px)}
 .card .pl span{font-size:13px;border:1px solid var(--line);border-radius:999px;padding:2px 10px;color:var(--soft)}
 .card .more{margin-top:auto;font-weight:600;color:var(--teal2)}
 .card.soon{border-style:dashed}
+img.ico{object-fit:cover}
+a.card.soon{border-style:dashed}
 .filters{display:flex;gap:8px;flex-wrap:wrap}
 .filters button{font:500 15px Inter,sans-serif;min-height:42px;padding:0 16px;border-radius:999px;border:1px solid var(--line);background:none;color:var(--soft);cursor:pointer}
 .filters button[aria-pressed=true]{background:var(--teal);border-color:var(--teal);color:#06201d}
@@ -75,7 +77,7 @@ input:focus,textarea:focus,select:focus{outline-color:var(--teal)}
       <div>
         <p class="kicker"><a href="index.html">E-Siyaş</a> / Apps</p>
         <h1>Apps made by <span style="white-space:nowrap">E-Siyaş</span></h1>
-        <p class="lead">Small, useful apps and games for Android, designed and built by Bora Tokali in Germany. Every app has its own page with features, permissions, privacy policy and support in one place.</p>
+        <p class="lead">Small, useful apps and games for Android and iOS, designed and built by the Tokali family in Germany. Every app has its own page with features, permissions, privacy policy and support in one place.</p>
         <div class="btns">
           <a class="btn tmain" href="#catalogue">Browse the apps</a>
           <a class="btn tghost" href="#contact">Contact the developer</a>
@@ -117,10 +119,10 @@ input:focus,textarea:focus,select:focus{outline-color:var(--teal)}
     <div class="wrap">
       <div>
         <h2>Contact</h2>
-        <p class="lead">Questions about an app, a bug to report, or an app idea of your own: write to Bora directly. Support for a single app is also on that app’s page.</p>
+        <p class="lead">Questions about an app, a bug to report, or an app idea of your own: write to us directly. Support for a single app is also on that app’s page.</p>
         <dl>
           <div><dt>Email</dt><dd><a href="mailto:info@esiyas.de">info@esiyas.de</a></dd></div>
-          <div><dt>Developer</dt><dd>Bora Tokali, E-Siyaş</dd></div>
+          <div><dt>Developer</dt><dd>E-Siyaş · TOKALI</dd></div>
         </dl>
       </div>
       <form id="f">
@@ -140,7 +142,7 @@ input:focus,textarea:focus,select:focus{outline-color:var(--teal)}
 
 <footer class="band" style="padding-block:28px">
   <div class="wrap">
-    <span>© 2026 E-Siyaş · Bora Tokali · esiyas.de</span>
+    <span>© 2026 E-Siyaş · a Tokali family company · esiyas.de</span>
     <nav>
       <a href="index.html">Home</a>
       <a href="decor.html">Decor</a>
@@ -154,13 +156,14 @@ input:focus,textarea:focus,select:focus{outline-color:var(--teal)}
 {
   /* Add a new app here: one line each. page = its own page in apps/, with permissions, privacy policy and support. */
   const apps = [
-    {n: 'İsim Şehir', l: 'İ', c: '#5fd0c2', st: 'live', s: 'Available on Android', d: 'The classic “name, city, animal” word game for friends nearby, playable without internet.', p: ['Android', 'Free with ads', 'Turkish'], page: 'apps/isim-sehir.html'},
-    {n: 'My Child', l: 'M', c: '#f1dca8', st: 'soon', s: 'In development', d: 'A new app currently being built. Details follow at launch.', p: ['Android']}
+    {n: 'İsim Şehir', img: 'apps/img/isim-sehir.jpg', st: 'live', s: 'Kelime oyunu · word game', d: 'The classic “name, city, animal” word game for friends nearby, playable without internet.', p: ['iOS', 'Android', 'Free with ads', 'Turkish'], page: 'apps/isim-sehir.html'},
+    {n: 'e-SiYaS Ingenieur', img: 'apps/img/e-siyas-ingenieur-icon.jpg', st: 'soon', s: 'Coming soon', d: 'A new app for iOS and Android. Full description coming soon.', p: ['iOS', 'Android'], page: 'apps/e-siyas-ingenieur.html'},
+    {n: 'My Child', img: 'apps/img/my-child-icon.jpg', st: 'soon', s: 'Coming soon', d: 'A new app for iOS and Android. Full description coming soon.', p: ['iOS', 'Android'], page: 'apps/my-child.html'}
   ];
   const box = document.getElementById('apps');
   box.innerHTML = apps.map(a => {
-    const inner = `<div class="top"><span class="ico" style="background:${a.c}">${a.l}</span><div><h3>${a.n}</h3><span class="st">${a.s}</span></div></div><p>${a.d}</p><div class="pl">${a.p.map(x => `<span>${x}</span>`).join('')}</div>${a.page ? '<span class="more">Details, permissions &amp; privacy →</span>' : ''}`;
-    return a.page ? `<a class="card" data-s="${a.st}" href="${a.page}">${inner}</a>` : `<div class="card soon" data-s="${a.st}">${inner}</div>`;
+    const inner = `<div class="top">${a.img ? `<img class="ico" src="${a.img}" alt="" width="60" height="60">` : `<span class="ico" style="background:${a.c}">${a.l}</span>`}<div><h3>${a.n}</h3><span class="st">${a.s}</span></div></div><p>${a.d}</p><div class="pl">${a.p.map(x => `<span>${x}</span>`).join('')}</div>${a.page ? `<span class="more">${a.st === 'live' ? 'Details, permissions &amp; privacy' : 'App page'} →</span>` : ''}`;
+    return a.page ? `<a class="card${a.st === 'soon' ? ' soon' : ''}" data-s="${a.st}" href="${a.page}">${inner}</a>` : `<div class="card soon" data-s="${a.st}">${inner}</div>`;
   }).join('');
   document.querySelectorAll('.filters button').forEach(b => b.onclick = () => {
     document.querySelectorAll('.filters button').forEach(x => x.setAttribute('aria-pressed', x === b));

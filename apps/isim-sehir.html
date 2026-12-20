@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>İsim Şehir – E-Siyaş Apps</title>
-<meta name="description" content="İsim Şehir, the offline word game for friends nearby, for iOS and Android. Features, permissions, privacy policy (Türkçe / English) and support.">
+<meta name="description" content="İsim Şehir, the offline word game for friends nearby. Free on Google Play, iOS coming soon. Features, permissions, privacy policy (Türkçe / English) and support.">
 <link rel="icon" href="../icon.png">
 <link rel="stylesheet" href="../fonts.css">
 <link rel="stylesheet" href="../site.css">
@@ -41,6 +41,11 @@ td{color:var(--soft)}
 .doc p,.doc li{color:var(--ink)}
 .doc a{color:var(--teal2)}
 input:focus,textarea:focus,select:focus{outline-color:var(--teal)}
+.shots{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 2px 18px;-webkit-overflow-scrolling:touch}
+.shots figure{flex:0 0 clamp(180px,22vw,240px);margin:0;scroll-snap-align:start}
+.shots img{display:block;width:100%;height:auto;border-radius:18px;border:1px solid var(--line);box-shadow:0 20px 40px -28px #1f2a3d66;background:#0f2a1c}
+.shots figcaption{font-size:14px;color:var(--soft);margin-top:10px;line-height:1.4}
+.btn.play{background:#1d2c4a;color:#fff;border-color:#1d2c4a}
 @media(max-width:900px){.feat{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:860px){.hero .wrap{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:600px){.feat{grid-template-columns:minmax(0,1fr)}.sub{top:96px}td:first-child{white-space:normal}}
@@ -66,29 +71,30 @@ input:focus,textarea:focus,select:focus{outline-color:var(--teal)}
       <div>
         <p class="kicker"><a href="../index.html">E-Siyaş</a> / <a href="../apps.html">Apps</a> / İsim Şehir</p>
         <h1>İsim Şehir</h1>
-        <p class="kicker" style="margin:12px 0 0">Kelime oyunu · word game for iOS and Android</p>
-        <p class="lead">The classic “name, city, animal” word game for friends in the same room. Pick a letter, race to fill the categories. Phones connect directly over Bluetooth and Wi-Fi Direct, so a round works anywhere, even without internet.</p>
+        <p class="kicker" style="margin:12px 0 0">Kelime oyunu · word game for Android, iOS coming soon</p>
+        <p class="lead">The classic “name, city, animal” word game, played side by side without internet. Up to 8 friends join one room over Bluetooth and Wi-Fi, or bots fill the empty seats. Spin the letter wheel and race to fill every category before time runs out.</p>
         <div class="btns">
-          <span class="btn tghost" aria-disabled="true" style="opacity:.7;cursor:default">App Store &amp; Google Play: links coming soon</span>
+          <a class="btn play" href="https://play.google.com/store/apps/details?id=de.esiyas.isimsehir" target="_blank" rel="noopener">Get it on Google Play</a>
+          <span class="btn tghost" aria-disabled="true" style="opacity:.7;cursor:default">App Store: coming soon</span>
           <a class="btn tmain" href="#privacy">Privacy policy</a>
         </div>
-        <div class="meta"><span>iOS</span><span>Android</span><span>Free with ads</span><span>Turkish</span><span>Ages 13+</span><span>Offline multiplayer</span></div>
+        <div class="meta"><span>Android: available</span><span>iOS: coming soon</span><span>Free with ads</span><span>Turkish</span><span>Ages 13+</span><span>Offline multiplayer</span></div>
       </div>
       <img class="logo-big" src="img/isim-sehir.jpg" alt="İsim Şehir – Kelime Oyunu logo: a cheerful boy with a book jumping over a Turkish city" width="480" height="480">
     </div>
   </section>
 
   <nav class="sub" aria-label="On this page"><div class="wrap">
-    <a href="#features">Features</a><a href="#permissions">Permissions</a><a href="#privacy">Privacy policy</a><a href="#support">Support</a>
+    <a href="#features">Features</a><a href="#screenshots">Screenshots</a><a href="#permissions">Permissions</a><a href="#privacy">Privacy policy</a><a href="#support">Support</a>
   </div></nav>
 
   <section class="band" id="features">
     <div class="wrap">
       <div class="head"><div><p class="kicker">Features</p><h2>Simple, social, offline</h2></div></div>
       <div class="feat">
-        <div class="f"><h3>Play together nearby</h3><p>Open a room and friends nearby join in seconds, no internet and no sign-up needed.</p></div>
-        <div class="f"><h3>Letters read aloud</h3><p>The chosen letter is announced with your phone’s text-to-speech, like a real game host.</p></div>
-        <div class="f"><h3>Your own style</h3><p>Choose a player name, avatar and colour theme, and keep your total score.</p></div>
+        <div class="f"><h3>Up to 8 players nearby</h3><p>Open a room and friends nearby join in seconds, no internet and no sign-up needed. Playing alone? Add bots.</p></div>
+        <div class="f"><h3>Letter wheel</h3><p>Spin the wheel for a random letter, or let the room admin choose it. The letter is read aloud, Turkish letters included.</p></div>
+        <div class="f"><h3>Your rules</h3><p>Add your own categories and set the number of rounds and the time per round. Unique answers score more.</p></div>
         <div class="f"><h3>Your data stays yours</h3><p>No account and no server. Names and scores stay on the phones in the game.</p></div>
         <div class="f"><h3>Free to play</h3><p>The game is free and supported by ads, with consent settings in the main menu.</p></div>
         <div class="f"><h3>In Turkish</h3><p>Made for the classic Turkish “İsim Şehir Hayvan” game played at home and school.</p></div>
@@ -96,7 +102,22 @@ input:focus,textarea:focus,select:focus{outline-color:var(--teal)}
     </div>
   </section>
 
-  <section class="band alt" id="permissions">
+  <section class="band alt" id="screenshots">
+    <div class="wrap">
+      <div class="head"><div><p class="kicker">Screenshots</p><h2>A look inside the game</h2><p>Swipe or scroll sideways to see all seven.</p></div></div>
+      <div class="shots">
+        <figure><img src="img/isim-sehir-3.jpg" alt="İsim Şehir screenshot: Home screen: open a room or join one" width="540" height="960" loading="lazy"><figcaption>Home screen: open a room or join one</figcaption></figure>
+        <figure><img src="img/isim-sehir-5.jpg" alt="İsim Şehir screenshot: The letter wheel picks the letter for the round" width="540" height="960" loading="lazy"><figcaption>The letter wheel picks the letter for the round</figcaption></figure>
+        <figure><img src="img/isim-sehir-4.jpg" alt="İsim Şehir screenshot: Fill in every category before the timer runs out" width="540" height="960" loading="lazy"><figcaption>Fill in every category before the timer runs out</figcaption></figure>
+        <figure><img src="img/isim-sehir-2.jpg" alt="İsim Şehir screenshot: Answers are compared and scored" width="540" height="960" loading="lazy"><figcaption>Answers are compared and scored</figcaption></figure>
+        <figure><img src="img/isim-sehir-6.jpg" alt="İsim Şehir screenshot: Room with friends and a bot, custom categories" width="540" height="960" loading="lazy"><figcaption>Room with friends and a bot, custom categories</figcaption></figure>
+        <figure><img src="img/isim-sehir-7.jpg" alt="İsim Şehir screenshot: Round winner and score table" width="540" height="960" loading="lazy"><figcaption>Round winner and score table</figcaption></figure>
+        <figure><img src="img/isim-sehir-1.jpg" alt="İsim Şehir screenshot: End of the game: who is the cleverest in the forest?" width="540" height="960" loading="lazy"><figcaption>End of the game: who is the cleverest in the forest?</figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="band" id="permissions">
     <div class="wrap">
       <div class="head"><div><p class="kicker">Permissions</p><h2>What the app asks for, and why</h2><p>You can revoke every permission in your phone’s settings at any time. Without them, playing with others is not possible. The list below describes the Android version.</p></div></div>
       <table>
@@ -110,7 +131,7 @@ input:focus,textarea:focus,select:focus{outline-color:var(--teal)}
     </div>
   </section>
 
-  <section class="band" id="privacy">
+  <section class="band alt" id="privacy">
     <div class="wrap policy">
       <div class="head"><div><p class="kicker">Privacy policy</p><h2>İsim Şehir privacy policy</h2></div></div>
       <div class="lang" role="group" aria-label="Language">
@@ -216,7 +237,7 @@ input:focus,textarea:focus,select:focus{outline-color:var(--teal)}
     </div>
   </section>
 
-  <section class="band contact alt" id="support">
+  <section class="band contact" id="support">
     <div class="wrap">
       <div>
         <h2>Support</h2>

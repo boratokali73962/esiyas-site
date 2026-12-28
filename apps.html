@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>E-Siyaş Apps – Android apps and games</title>
-<meta name="description" content="Apps by E-Siyaş: Android apps and games such as İsim Şehir, each with its own privacy policy and support page from Garbsen, Germany.">
+<title>E-Siyaş Apps – apps and games for Android and web</title>
+<meta name="description" content="Apps by E-Siyaş: apps and games such as İsim Şehir and My Child, each with its own privacy policy and support page from Garbsen, Germany.">
 <link rel="icon" href="icon.png">
 <link rel="stylesheet" href="fonts.css">
 <link rel="stylesheet" href="site.css">
@@ -157,8 +157,8 @@ input:focus,textarea:focus,select:focus{outline-color:var(--teal)}
   /* Add a new app here: one line each. page = its own page in apps/, with permissions, privacy policy and support. */
   const apps = [
     {n: 'İsim Şehir', img: 'apps/img/isim-sehir.jpg', st: 'live', s: 'Kelime oyunu · word game', d: 'The classic “name, city, animal” word game for up to 8 friends nearby, or with bots, playable without internet. Now on Google Play.', p: ['Android', 'iOS soon', 'Free with ads', 'Turkish'], page: 'apps/isim-sehir.html'},
-    {n: 'e-SiYaS Ingenieur', img: 'apps/img/e-siyas-ingenieur-icon.jpg', st: 'soon', s: 'Coming soon', d: 'A new app for iOS and Android. Full description coming soon.', p: ['iOS', 'Android'], page: 'apps/e-siyas-ingenieur.html'},
-    {n: 'My Child', img: 'apps/img/my-child-icon.jpg', st: 'soon', s: 'Coming soon', d: 'Know they’re safe. Without asking. Live map, arrival alerts for school and home, one-tap SOS, route history and safe places. 14 days free, then €2.99 a month.', p: ['iOS soon', 'Android soon'], page: 'apps/my-child.html'}
+    {n: 'My Child', img: 'apps/img/my-child-icon.jpg', st: 'live', s: 'Family locator & SOS', d: 'Know they’re safe. Without asking. Live map, arrival alerts for school and home, SOS button and today’s route. Now on Google Play, and in the browser for parents.', p: ['Android', 'Web', 'iOS soon', '14 days free', 'No ads'], page: 'apps/my-child.html'},
+    {n: 'e-SiYaS Ingenieur', img: 'apps/img/e-siyas-ingenieur-icon.jpg', st: 'soon', s: 'Coming soon', d: 'A new app for iOS and Android. Full description coming soon.', p: ['iOS', 'Android'], page: 'apps/e-siyas-ingenieur.html'}
   ];
   const box = document.getElementById('apps');
   box.innerHTML = apps.map(a => {

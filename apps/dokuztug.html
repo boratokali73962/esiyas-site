@@ -1,0 +1,240 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>DokuzTuğ – E-Siyaş Apps</title>
+<meta name="description" content="DokuzTuğ, a fighting and adventure game with heroes of the Oghuz epics. Coming soon to Google Play. Screenshots, privacy policy (Türkçe / English) and support.">
+<link rel="icon" href="../icon.png">
+<link rel="stylesheet" href="../fonts.css">
+<link rel="stylesheet" href="../site.css">
+<style>
+nav a:hover,nav a[aria-current]{color:var(--teal2)}
+.hero{background:radial-gradient(100% 90% at 85% 30%,#dff1ee 0%,var(--deep) 70%)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:center}
+.hero h1{font-size:clamp(36px,5.2vw,62px)}
+.logo-big{width:100%;max-width:420px;height:auto;border-radius:24px;justify-self:center;box-shadow:0 30px 60px -30px #1f2a3d55}
+.hero p.lead{font-size:clamp(17px,1.5vw,19px);color:var(--soft);max-width:34em;margin:20px 0 28px}
+.meta{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
+.meta span{font-size:14px;border:1px solid var(--teal3);border-radius:999px;padding:4px 12px;color:var(--teal2)}
+.sub{position:sticky;top:59px;z-index:4;background:var(--bg);border-bottom:1px solid var(--line);padding:0 max(5vw,16px);overflow-x:auto}
+.sub .wrap{display:flex;gap:24px;white-space:nowrap}
+.sub a{display:inline-block;padding:14px 0;text-decoration:none;color:var(--soft);font-weight:500;flex:none}
+.sub a:hover{color:var(--teal2)}
+html{scroll-padding-top:120px}
+.feat{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.f{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px}
+.f h3{font-size:20px;margin-bottom:8px}
+.f p{margin:0;color:var(--soft)}
+.alt{background:var(--deep)}
+table{width:100%;border-collapse:collapse;font-size:15px}
+th,td{text-align:left;padding:14px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+th{color:var(--teal2);font-weight:600}
+td:first-child{font-weight:600;white-space:nowrap}
+td{color:var(--soft)}
+.policy{max-width:820px}
+.lang{display:flex;gap:8px;margin-bottom:24px}
+.lang button{font:500 15px Inter,sans-serif;min-height:42px;padding:0 16px;border-radius:999px;border:1px solid var(--line);background:none;color:var(--soft);cursor:pointer}
+.lang button[aria-pressed=true]{background:var(--teal);border-color:var(--teal);color:#06201d}
+.doc{color:var(--ink);line-height:1.65}
+.doc h3{font-size:20px;margin:30px 0 8px}
+.doc p,.doc li{color:var(--ink)}
+.doc a{color:var(--teal2)}
+input:focus,textarea:focus,select:focus{outline-color:var(--teal)}
+.shots{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 2px 18px;-webkit-overflow-scrolling:touch}
+.shots figure{flex:0 0 clamp(280px,42vw,480px);margin:0;scroll-snap-align:start}
+.shots img{display:block;width:100%;height:auto;border-radius:18px;border:1px solid var(--line);box-shadow:0 20px 40px -28px #1f2a3d66;background:#0f2a1c}
+.shots figcaption{font-size:14px;color:var(--soft);margin-top:10px;line-height:1.4}
+.btn.play{background:#1d2c4a;color:#fff;border-color:#1d2c4a}
+@media(max-width:900px){.feat{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:860px){.hero .wrap{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){.feat{grid-template-columns:minmax(0,1fr)}.sub{top:96px}td:first-child{white-space:normal}}
+</style>
+</head>
+<body class="t">
+
+<header>
+  <div class="wrap">
+    <a class="logo" href="../index.html"><img src="../icon.png" alt="">E-Siyaş</a>
+    <nav>
+      <a href="../index.html">Home</a>
+      <a href="../decor.html">Decor shop</a>
+      <a href="../apps.html" aria-current="page">Apps</a>
+      <a href="#support">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <section class="band hero">
+    <div class="wrap">
+      <div>
+        <p class="kicker"><a href="../index.html">E-Siyaş</a> / <a href="../apps.html">Apps</a> / DokuzTuğ</p>
+        <h1>DokuzTuğ</h1>
+        <p class="kicker" style="margin:12px 0 0">Destan oyunu · action adventure for Android</p>
+        <p class="lead">Fight, hunt and adventure on the steppe with heroes from the Book of Dede Korkut, the Epic of Oghuz Khagan and Turkic history. Ten heroes, each with their own weapons, horse and hunting animal.</p>
+        <div class="btns">
+          <span class="btn tghost" aria-disabled="true" style="opacity:.7;cursor:default">Google Play: coming soon</span>
+          <a class="btn tmain" href="#privacy">Privacy policy</a>
+        </div>
+        <div class="meta"><span>Android: coming soon</span><span>Free with ads</span><span>Turkish / English</span><span>Ages 16+</span><span>Playable offline</span></div>
+      </div>
+      <img class="logo-big" src="img/dokuztug.jpg" alt="DokuzTuğ logo" width="480" height="480">
+    </div>
+  </section>
+
+  <nav class="sub" aria-label="On this page"><div class="wrap">
+    <a href="#screenshots">Screenshots</a><a href="#privacy">Privacy policy</a><a href="#support">Support</a>
+  </div></nav>
+
+  <section class="band" id="screenshots">
+    <div class="wrap">
+      <div class="head"><div><p class="kicker">Screenshots</p><h2>A look inside the game</h2><p>Swipe or scroll sideways to see all six.</p></div></div>
+      <div class="shots">
+        <figure><img src="img/dokuztug-1.jpg" alt="DokuzTuğ screenshot: Karluk Bey against the snow leopard" width="1280" height="720" loading="lazy"><figcaption>Karluk Bey against the snow leopard</figcaption></figure>
+        <figure><img src="img/dokuztug-2.jpg" alt="DokuzTuğ screenshot: Burla Hatun against the seven-headed dragon" width="1280" height="720" loading="lazy"><figcaption>Burla Hatun against the seven-headed dragon</figcaption></figure>
+        <figure><img src="img/dokuztug-3.jpg" alt="DokuzTuğ screenshot: Epics, arena and side quests" width="1280" height="720" loading="lazy"><figcaption>Epics, arena and side quests</figcaption></figure>
+        <figure><img src="img/dokuztug-4.jpg" alt="DokuzTuğ screenshot: Selcen Hatun against Şökli Melik" width="1280" height="720" loading="lazy"><figcaption>Selcen Hatun against Şökli Melik</figcaption></figure>
+        <figure><img src="img/dokuztug-5.jpg" alt="DokuzTuğ screenshot: Segrek against the High Kam" width="1280" height="720" loading="lazy"><figcaption>Segrek against the High Kam</figcaption></figure>
+        <figure><img src="img/dokuztug-6.jpg" alt="DokuzTuğ screenshot: The heroes" width="1280" height="720" loading="lazy"><figcaption>The heroes</figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="band alt" id="privacy">
+    <div class="wrap policy">
+      <div class="head"><div><p class="kicker">Privacy policy</p><h2>DokuzTuğ privacy policy</h2></div></div>
+      <div class="lang" role="group" aria-label="Language">
+        <button data-l="tr" aria-pressed="true">Türkçe</button>
+        <button data-l="en" aria-pressed="false">English</button>
+      </div>
+      <div class="doc" id="privacy-tr" lang="tr">
+
+<p>Yürürlük tarihi: 30 Aralık 2026</p>
+
+<h3>1. Sorumlu</h3>
+<p>DokuzTuğ mobil oyununu E-Siyaş yayımlar ve verilerin işlenmesinden sorumludur. Açık kimlik ve adres: <a href="../impressum.html">esiyas.de/impressum.html</a>. E-posta: <a href="mailto:info@esiyas.de">info@esiyas.de</a></p>
+
+<h3>2. Cihazda tutulan bilgiler</h3>
+<p>Oyun hesap istemez. Yazdığın rumuz ya da ad, ilerlemen ve ayarların yalnız cihazında tutulur, bize gönderilmez. Oyunu kaldırınca ya da uygulama verilerini silince bunlar da silinir.</p>
+
+<h3>3. Reklamlar</h3>
+<p>Oyunda Google AdMob reklamları gösterilir. Google Ireland Limited; IP adresini ve ondan çıkarılan yaklaşık konumu, reklam kimliğini ve öteki cihaz kimliklerini, uygulama ve reklam etkileşimlerini, kilitlenme ve performans bilgilerini işler. Amaç reklam göstermek, reklamları ölçmek ve dolandırıcılığı önlemektir. Ayrıntılar: <a href="https://policies.google.com/technologies/partner-sites">policies.google.com/technologies/partner-sites</a></p>
+
+<h3>4. İznin</h3>
+<p>Reklam hizmeti başlamadan önce oyunda bir izin penceresi açılır. Cihazındaki bilgilere erişimin dayanağı bu izindir (Alman TDDDG 25. madde, GDPR 6. madde 1. fıkra a bendi). İzni istediğin zaman oyunda Oyuncu sayfasındaki “Reklam izni” düğmesinden değiştirebilir ya da geri çekebilirsin. Geri çekmek, o ana kadarki işlemeyi geçersiz kılmaz. İzin vermesen de oyunu oynayabilirsin.</p>
+
+<h3>5. Yurt dışına aktarım ve saklama</h3>
+<p>Google verileri ABD’de ve başka ülkelerde de işleyebilir; dayandığı güvenceleri ve saklama sürelerini <a href="https://policies.google.com/privacy">policies.google.com/privacy</a> adresinde açıklar. Biz bu verilerin bir kopyasını tutmayız, yalnız toplu reklam raporlarını görürüz.</p>
+
+<h3>6. Reklam kimliği</h3>
+<p>Reklam kimliğini telefonunun Google ayarlarından sıfırlayabilir ya da silebilirsin.</p>
+
+<h3>7. Haklarının kullanımı</h3>
+<p>Verilerine erişme, düzeltme, silme, işlemeyi sınırlama, itiraz ve veri taşıma hakların var. Türkiye’deysen 6698 sayılı Kanun’un 11. maddesindeki haklar da geçerlidir. Bize <a href="mailto:info@esiyas.de">info@esiyas.de</a> adresinden yazabilirsin. Bir veri koruma kurumuna şikâyette de bulunabilirsin.</p>
+
+<h3>8. Yaş</h3>
+<p>Oyun 16 yaş ve üstü içindir. Daha küçük bir çocuğun verisinin işlendiğini düşünüyorsan bize yaz.</p>
+
+<h3>9. Değişiklikler</h3>
+<p>Politika değişirse yeni metin bu sayfada, yeni tarihle yayımlanır.</p>
+
+      </div>
+      <div class="doc" id="privacy-en" lang="en" hidden>
+
+<p>Effective date: 30 December 2026</p>
+
+<h3>1. Controller</h3>
+<p>E-Siyaş publishes the DokuzTug mobile game and is responsible for data processing. Full identity and address: <a href="../impressum.html">esiyas.de/impressum.html</a>. Email: <a href="mailto:info@esiyas.de">info@esiyas.de</a></p>
+
+<h3>2. Information kept on your device</h3>
+<p>The game needs no account. The nickname or name you enter, your progress and your settings stay on your device and are not sent to us. They are deleted when you uninstall the game or clear its data.</p>
+
+<h3>3. Advertising</h3>
+<p>The game shows Google AdMob ads. Google Ireland Limited processes your IP address and the approximate location derived from it, your advertising ID and other device identifiers, app and ad interactions, and crash and performance information. The purpose is to show and measure ads and to prevent fraud. Details: <a href="https://policies.google.com/technologies/partner-sites">policies.google.com/technologies/partner-sites</a></p>
+
+<h3>4. Your consent</h3>
+<p>The game shows a consent window before the ad service starts. This consent is the basis for accessing information on your device (Section 25 of the German TDDDG, Article 6(1)(a) GDPR). You can change or withdraw it at any time with the “Ad consent” button on the Player page. Withdrawal does not affect processing that has already taken place. You can play the game without giving consent.</p>
+
+<h3>5. Transfers and retention</h3>
+<p>Google may also process data in the USA and other countries; it explains its safeguards and retention periods at <a href="https://policies.google.com/privacy">policies.google.com/privacy</a>. We keep no copy of this data and only see aggregated ad reports.</p>
+
+<h3>6. Advertising ID</h3>
+<p>You can reset or delete your advertising ID in your phone’s Google settings.</p>
+
+<h3>7. Your rights</h3>
+<p>You have the right to access, correct and delete your data, to restrict or object to its processing, and to data portability. Write to us at <a href="mailto:info@esiyas.de">info@esiyas.de</a>. You can also complain to a data protection authority.</p>
+
+<h3>8. Age</h3>
+<p>The game is for people aged 16 and over. If you believe a younger child’s data has been processed, contact us.</p>
+
+<h3>9. Changes</h3>
+<p>If this policy changes, the new text is published on this page with a new date.</p>
+
+      </div>
+    </div>
+  </section>
+
+  <section class="band contact" id="support">
+    <div class="wrap">
+      <div>
+        <h2>Support</h2>
+        <p class="lead">A question about DokuzTuğ, a bug to report or a data request: write to the developer directly.</p>
+        <dl>
+          <div><dt>Email</dt><dd><a href="mailto:info@esiyas.de?subject=DokuzTu%C4%9F">info@esiyas.de</a></dd></div>
+          <div><dt>Developer</dt><dd>E-Siyaş · TOKALI · <a href="../impressum.html">Impressum</a></dd></div>
+        </dl>
+      </div>
+      <form id="f">
+        <div class="row2">
+          <label>Name<input id="f-name" required autocomplete="name"></label>
+          <label>Email<input id="f-mail" type="email" required autocomplete="email"></label>
+        </div>
+        <label>Topic<select id="f-topic"><option>DokuzTuğ: support</option><option>DokuzTuğ: bug report</option><option>DokuzTuğ: privacy or data request</option><option>DokuzTuğ: feedback</option></select></label>
+        <label>Message<textarea id="f-msg" required placeholder="Phone model, what happened"></textarea></label>
+        <label class="chk"><input id="f-ok" type="checkbox" required style="accent-color:var(--teal)"><span>I agree that my details are used to answer my request, as described in the <a href="../datenschutz.html">privacy policy</a>.</span></label>
+        <button class="btn tmain" type="submit">Send by email</button>
+        <div class="ok" id="f-done" hidden>Your email app opens with the message ready to send. You can also write directly to info@esiyas.de.</div>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer class="band" style="padding-block:28px">
+  <div class="wrap">
+    <span>© 2026 E-Siyaş · a Tokali family company · esiyas.de</span>
+    <nav>
+      <a href="../index.html">Home</a>
+      <a href="../apps.html">All apps</a>
+      <a href="../impressum.html">Impressum</a>
+      <a href="../datenschutz.html">Privacy (Datenschutz)</a>
+    </nav>
+  </div>
+</footer>
+
+<script>
+{
+  const btns = document.querySelectorAll('.lang button');
+  const show = l => {
+    btns.forEach(b => b.setAttribute('aria-pressed', b.dataset.l === l));
+    document.getElementById('privacy-tr').hidden = l !== 'tr';
+    document.getElementById('privacy-en').hidden = l !== 'en';
+  };
+  btns.forEach(b => b.onclick = () => show(b.dataset.l));
+  const pick = () => {
+    const h = location.hash;
+    if (h === '#privacy-en') show('en');
+    if (h === '#privacy-tr') show('tr');
+    if (h.startsWith('#privacy-')) document.getElementById('privacy').scrollIntoView();
+  };
+  pick(); addEventListener('hashchange', pick);
+  document.getElementById('f').addEventListener('submit', e => {
+    e.preventDefault();
+    const v = id => document.getElementById(id).value;
+    document.getElementById('f-done').hidden = false;
+    location.href = 'mailto:info@esiyas.de?subject=' + encodeURIComponent(v('f-topic')) + '&body=' + encodeURIComponent(v('f-msg') + '\n\n' + v('f-name') + ' <' + v('f-mail') + '>');
+  });
+}
+</script>
+</body>
+</html>

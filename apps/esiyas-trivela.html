@@ -1,0 +1,212 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>esiyas trivela – E-Siyaş Apps</title>
+<meta name="description" content="esiyas trivela, a football referee game for Android. Features, permissions, privacy policy and support.">
+<link rel="icon" href="../icon.png">
+<link rel="stylesheet" href="../fonts.css">
+<link rel="stylesheet" href="../site.css">
+<style>
+nav a:hover,nav a[aria-current]{color:var(--teal2)}
+.hero{background:radial-gradient(100% 90% at 85% 30%,#dff1ee 0%,var(--deep) 70%)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:center}
+.hero h1{font-size:clamp(36px,5.2vw,62px)}
+.logo-big{width:100%;max-width:420px;height:auto;border-radius:24px;justify-self:center;box-shadow:0 30px 60px -30px #1f2a3d55}
+.hero p.lead{font-size:clamp(17px,1.5vw,19px);color:var(--soft);max-width:34em;margin:20px 0 28px}
+.meta{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
+.meta span{font-size:14px;border:1px solid var(--teal3);border-radius:999px;padding:4px 12px;color:var(--teal2)}
+.sub{position:sticky;top:59px;z-index:4;background:var(--bg);border-bottom:1px solid var(--line);padding:0 max(5vw,16px);overflow-x:auto}
+.sub .wrap{display:flex;gap:24px;white-space:nowrap}
+.sub a{display:inline-block;padding:14px 0;text-decoration:none;color:var(--soft);font-weight:500;flex:none}
+.sub a:hover{color:var(--teal2)}
+html{scroll-padding-top:120px}
+.feat{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.f{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px}
+.f h3{font-size:20px;margin-bottom:8px}
+.f p{margin:0;color:var(--soft)}
+.alt{background:var(--deep)}
+table{width:100%;border-collapse:collapse;font-size:15px}
+th,td{text-align:left;padding:14px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+th{color:var(--teal2);font-weight:600}
+td:first-child{font-weight:600;white-space:nowrap}
+td{color:var(--soft)}
+.policy{max-width:820px}
+.lang{display:flex;gap:8px;margin-bottom:24px}
+.lang button{font:500 15px Inter,sans-serif;min-height:42px;padding:0 16px;border-radius:999px;border:1px solid var(--line);background:none;color:var(--soft);cursor:pointer}
+.lang button[aria-pressed=true]{background:var(--teal);border-color:var(--teal);color:#06201d}
+.doc{color:var(--ink);line-height:1.65}
+.doc h3{font-size:20px;margin:30px 0 8px}
+.doc p,.doc li{color:var(--ink)}
+.doc a{color:var(--teal2)}
+input:focus,textarea:focus,select:focus{outline-color:var(--teal)}
+.shots{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 2px 18px;-webkit-overflow-scrolling:touch}
+.shots figure{flex:0 0 clamp(180px,22vw,240px);margin:0;scroll-snap-align:start}
+.shots img{display:block;width:100%;height:auto;border-radius:18px;border:1px solid var(--line);box-shadow:0 20px 40px -28px #1f2a3d66;background:#0f2a1c}
+.shots figcaption{font-size:14px;color:var(--soft);margin-top:10px;line-height:1.4}
+.btn.play{background:#1d2c4a;color:#fff;border-color:#1d2c4a}
+@media(max-width:900px){.feat{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:860px){.hero .wrap{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){.feat{grid-template-columns:minmax(0,1fr)}.sub{top:96px}td:first-child{white-space:normal}}
+</style>
+</head>
+<body class="t">
+
+<header>
+  <div class="wrap">
+    <a class="logo" href="../index.html"><img src="../icon.png" alt="">E-Siyaş</a>
+    <nav>
+      <a href="../index.html">Home</a>
+      <a href="../decor.html">Decor shop</a>
+      <a href="../apps.html" aria-current="page">Apps</a>
+      <a href="#support">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <section class="band hero">
+    <div class="wrap">
+      <div>
+        <p class="kicker"><a href="../index.html">E-Siyaş</a> / <a href="../apps.html">Apps</a> / esiyas trivela</p>
+        <h1>esiyas trivela</h1>
+        <p class="kicker" style="margin:12px 0 0">Football referee game for Android</p>
+        <p class="lead">Watch a football incident from any angle and as often as you like, then make the call as the referee. Each decision is explained with the relevant Law.</p>
+        <div class="btns"><a class="btn tmain" href="#privacy">Privacy policy</a></div>
+        <div class="meta"><span>Android: coming soon</span><span>Free with ads</span><span>Game language: Turkish</span><span>Ages 13+</span><span>No account</span></div>
+      </div>
+      <img class="logo-big" src="img/esiyas-trivela.png" alt="esiyas trivela logo: a yellow card with a star and a curved ball path" width="480" height="480">
+    </div>
+  </section>
+
+  <nav class="sub" aria-label="On this page"><div class="wrap">
+    <a href="#features">Features</a><a href="#permissions">Permissions</a><a href="#privacy">Privacy policy</a><a href="#support">Support</a>
+  </div></nav>
+
+  <section class="band" id="features">
+    <div class="wrap">
+      <div class="head"><div><p class="kicker">Features</p><h2>The decision is yours, referee</h2></div></div>
+      <div class="feat">
+        <div class="f"><h3>132 incidents</h3><p>Six invented leagues. Replay, slow motion, zoom and a pitch-side VAR monitor.</p></div>
+        <div class="f"><h3>Explained decisions</h3><p>After each decision you read what is right, why, and which Law it comes from.</p></div>
+        <div class="f"><h3>Your referee career</h3><p>Observer marks, seasons, awards and new leagues as your average rises.</p></div>
+        <div class="f"><h3>Your progress stays on your phone</h3><p>No account and no game server. Your referee name and marks stay on the device.</p></div>
+        <div class="f"><h3>Free to play</h3><p>Supported by ads. No ad ever appears while an incident plays or while you decide.</p></div>
+        <div class="f"><h3>A simulation</h3><p>Teams, leagues, players and incidents are fictional. Not connected to any football body.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band" id="permissions">
+    <div class="wrap">
+      <div class="head"><div><p class="kicker">Permissions</p><h2>What the app uses, and why</h2><p>The app never asks for your location, camera, microphone, contacts or files.</p></div></div>
+      <table>
+        <thead><tr><th>Permission</th><th>Why it is needed</th></tr></thead>
+        <tbody>
+          <tr><td>Internet and network state</td><td>Only for ads, the consent dialog and links you tap. The game itself works without internet.</td></tr>
+          <tr><td>Advertising ID</td><td>Used by Google AdMob. You can reset or delete it in the Android settings.</td></tr>
+          <tr><td>Basic phone state, background work</td><td>Added by Google’s ad library, for example to read the type of network and to finish its own tasks. The app itself does not use them.</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="band alt" id="privacy">
+    <div class="wrap policy">
+      <div class="head"><div><p class="kicker">Privacy policy</p><h2>esiyas trivela privacy policy</h2></div></div>
+      <div class="doc" id="privacy-en">
+
+<p>Last updated: 2 January 2027. This privacy policy applies to the "esiyas trivela" Android app for Google Play by Bora Tokali (E-Siyaş).</p>
+
+<h3>1. Controller</h3>
+<p>Bora Tokali, E-Siyaş, Venushof 6d, 30823 Garbsen, Germany<br>Email: <a href="mailto:info@esiyas.de">info@esiyas.de</a></p>
+
+<h3>2. In short</h3>
+<p>esiyas trivela is a single-player referee game. There is no account, we do not run a game server and we do not receive any game data. Personal data is processed only for advertising (Google AdMob), and only with your consent where consent is required.</p>
+
+<h3>3. Data stored only on your phone</h3>
+<ul>
+<li>Your referee name, if you enter one</li>
+<li>Your decisions, marks, points and awards</li>
+<li>Game settings such as sound, and the number of incidents played, used to limit how often ads appear</li>
+</ul>
+<p>This data is not sent to us. The "Kayıtlarımı sil" (delete my records) button in the game deletes your game records. Everything is deleted when you uninstall the app or clear its data in the Android settings.</p>
+
+<h3>4. Permissions</h3>
+<ul>
+<li><strong>Internet and network state:</strong> only for ads, the consent dialog and links you tap. The game itself works without the internet.</li>
+<li><strong>Advertising ID, basic phone state and background permissions:</strong> added and used by Google's ad library.</li>
+</ul>
+<p>The app does not ask for location, camera, microphone, contacts or file access.</p>
+
+<h3>5. Advertising (Google AdMob) and consent</h3>
+<p>The app shows ads through Google AdMob. For users in the EEA, the provider is Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Ireland. To deliver and measure ads, prevent fraud and, with your consent, personalise ads, the following may be processed in particular: your phone's advertising ID, your IP address (approximate location), device and app information, crash and diagnostic data, and your interactions with ads.</p>
+<p>Before ads are loaded, we ask for your consent through Google's consent tool (User Messaging Platform) where consent is required. The legal basis is your consent under Art. 6(1)(a) GDPR and § 25(1) of the German TDDDG. You can change or withdraw your consent at any time with the "Reklam izinleri" (ad consent) button in the "Gizlilik" (privacy) section of the game. You can reset or delete the advertising ID in the Android settings.</p>
+<p>Google may also transfer data to the USA. Google LLC is certified under the EU-US Data Privacy Framework. More information: <a href="https://policies.google.com/privacy">Google Privacy Policy</a> and <a href="https://policies.google.com/technologies/partner-sites">How Google uses information from partner apps</a>.</p>
+<p>You watch a rewarded ad only if you choose to. Rewards are in-game practice and cosmetic items; they do not change your marks or points.</p>
+
+<h3>6. Age limit</h3>
+<p>esiyas trivela is intended for people aged 13 and over. We do not collect game data; ad data is processed only by Google as described in section 5. If you believe your child's data has been processed, please contact us.</p>
+
+<h3>7. Your rights</h3>
+<p>You have the right of access (Art. 15 GDPR), rectification (Art. 16), erasure (Art. 17), restriction of processing (Art. 18), data portability (Art. 20) and objection (Art. 21). You can withdraw your consent at any time with effect for the future (Art. 7(3)). Because we do not store any game data, please also contact Google for requests about advertising data.</p>
+<p>You can lodge a complaint with a data protection supervisory authority, for example: Die Landesbeauftragte für den Datenschutz Niedersachsen, Prinzenstraße 5, 30159 Hannover, Germany.</p>
+
+<h3>8. Contact and changes</h3>
+<p>For privacy questions, please write to <a href="mailto:info@esiyas.de">info@esiyas.de</a>. We update this policy when the app changes; the version published here applies.</p>
+
+      
+      </div>
+    </div>
+  </section>
+
+  <section class="band contact" id="support">
+    <div class="wrap">
+      <div>
+        <h2>Support</h2>
+        <p class="lead">A question about esiyas trivela, a bug to report or a data request: write to the developer directly.</p>
+        <dl>
+          <div><dt>Email</dt><dd><a href="mailto:info@esiyas.de?subject=esiyas%20trivela">info@esiyas.de</a></dd></div>
+          <div><dt>Developer</dt><dd>E-Siyaş · TOKALI · <a href="../impressum.html">Impressum</a></dd></div>
+        </dl>
+      </div>
+      <form id="f">
+        <div class="row2">
+          <label>Name<input id="f-name" required autocomplete="name"></label>
+          <label>Email<input id="f-mail" type="email" required autocomplete="email"></label>
+        </div>
+        <label>Topic<select id="f-topic"><option>esiyas trivela: support</option><option>esiyas trivela: bug report</option><option>esiyas trivela: privacy or data request</option><option>esiyas trivela: feedback</option></select></label>
+        <label>Message<textarea id="f-msg" required placeholder="Phone model, what happened"></textarea></label>
+        <label class="chk"><input id="f-ok" type="checkbox" required style="accent-color:var(--teal)"><span>I agree that my details are used to answer my request, as described in the <a href="../datenschutz.html">privacy policy</a>.</span></label>
+        <button class="btn tmain" type="submit">Send by email</button>
+        <div class="ok" id="f-done" hidden>Your email app opens with the message ready to send. You can also write directly to info@esiyas.de.</div>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer class="band" style="padding-block:28px">
+  <div class="wrap">
+    <span>© 2026 E-Siyaş · a Tokali family company · esiyas.de</span>
+    <nav>
+      <a href="../index.html">Home</a>
+      <a href="../apps.html">All apps</a>
+      <a href="../impressum.html">Impressum</a>
+      <a href="../datenschutz.html">Privacy (Datenschutz)</a>
+    </nav>
+  </div>
+</footer>
+
+<script>
+{
+  document.getElementById('f').addEventListener('submit', e => {
+    e.preventDefault();
+    const v = id => document.getElementById(id).value;
+    document.getElementById('f-done').hidden = false;
+    location.href = 'mailto:info@esiyas.de?subject=' + encodeURIComponent(v('f-topic')) + '&body=' + encodeURIComponent(v('f-msg') + '\n\n' + v('f-name') + ' <' + v('f-mail') + '>');
+  });
+}
+</script>
+</body>
+</html>
